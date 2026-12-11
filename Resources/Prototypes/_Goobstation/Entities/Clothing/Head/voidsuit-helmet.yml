@@ -434,9 +434,9 @@
   description: A helmet with a built-in fedora for the detective's hardsuit.
   components:
   - type: Sprite
-    sprite: _Goobstation/Clothing/Head/Hardsuits/detective.rsi
+    sprite: _Dumont/Clothing/Head/Hardsuits/detective.rsi # Dumont - Security hardsuits resprite
   - type: Clothing
-    sprite: _Goobstation/Clothing/Head/Hardsuits/detective.rsi
+    sprite: _Dumont/Clothing/Head/Hardsuits/detective.rsi # Dumont - Security hardsuits resprite
   - type: PointLight
     color: "#00FFFF"
     rotation: 30

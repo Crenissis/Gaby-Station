@@ -436,9 +436,9 @@
   description: A hardsuit custom-made for the Detective. It has a strong smell of alcohol and cigarettes.
   components:
   - type: Sprite
-    sprite: _Goobstation/Clothing/OuterClothing/Hardsuits/detective.rsi
+    sprite: _Dumont/Clothing/OuterClothing/Hardsuits/detective.rsi # Dumont - Security hardsuits resprite
   - type: Clothing
-    sprite: _Goobstation/Clothing/OuterClothing/Hardsuits/detective.rsi
+    sprite: _Dumont/Clothing/OuterClothing/Hardsuits/detective.rsi # Dumont - Security hardsuits resprite
   - type: ToggleableClothing
     clothingPrototypes:
       head: ClothingHeadHelmetHardsuitDetective
